@@ -1,0 +1,2999 @@
+
+--- Page 1 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               1                                Department of Mathematics 
+ 
+Module – 1 Multiple Integrals 
+ 
+Evaluation of double integration Cartesian and plane polar coordinates – Evaluation of double integration 
+by changing order of integration – Area as a double integral (Cartesian) – Area as a double integral (Polar) 
+– Triple integration in Cartesian coordinates – Conversion from Cartesian to polar in double integrals – 
+Volume using triple integral – Application of Multiple integral in Engineering. 
+Evaluation of double integration – Cartesian and Polar coordinates 
+  
+Type – 1 Limits are constants 
+1. Evaluate 
+  dydxyx 
+1
+0
+2
+1
+22 . 
+ 
+Solution: 
+  dyyxxdydxyx         1 0 2 1 2 31 0 2 1 22 3
+ 
+                                   
+dyyy                1 0 22 3 123 8  
+                                   
+dyy      
+1
+0
+2
+3
+7  
+                                   
+3
+8
+33
+7
+1
+0
+3
+       yy  
+ 
+Note: 
+  3 8
+2
+1
+1
+0
+22  dxdyyx
+ 
+If the limits of integration are constants, then the order of integration is insignificant.
+ 
+2. Evaluate 
+  dxdyyxyx 
+3
+0
+2
+0 . 
+ Solution: 
+    dxdyyxyxdxdyyxyx  
+3
+0
+2
+0
+22
+3
+0
+2
+0
+ 
+                                     
+dxyxyx         3 0 2 0 322 32  
+                                    
+dxxx      
+3
+0
+2
+3
+82  
+                                    
+3023 8 32
+3
+0
+23
+       xx                                      
+--- Page 2 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               2                                Department of Mathematics 
+ 
+3. Evaluate 
+
+a b
+yx
+dydx
+2 2 . 
+ Solution: 
+         a ba b y dy x dx yx dydx 2 22 2
+ 
+                  
+ 
+a
+b
+y
+dyx
+2
+2log  
+                  
+   ab xx 22 loglog  
+                  
+
+
+
+
+
+
+
+
+ 2log2log ab  
+4. Evaluate 
+ddrr
+3
+0
+2
+0 . 
+ Solution: 
+ 
+  6222 3 0
+3
+0
+3
+0
+2
+0
+23
+0
+2
+0
+        ddrddrr
+ 
+  
+Type – 2 Limits are variables 
+5. Evaluate 
+  dxdyyxyx
+x
+x
+ 
+1
+0 . 
+ Solution: 
+    dxdyyxyxdxdyyxyx
+x
+x
+x
+x
+ 
+1
+0
+22
+1
+0
+ 
+                                     
+dxyxyx
+x
+x
+        1 0 322 32  
+                                    
+dxxxxx         1 0 442/53 3232  
+                                    
+56
+3
+1510
+2
+738
+1
+0
+552/74
+
+
+
+
+
+
+
+
+
+
+
+
+
+ xxxx                                      
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- Page 3 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               3                                Department of Mathematics 
+ 
+ 
+6. Evaluate 
+dxdyy
+a xa
+ 
+
+0 0
+22 . 
+ 
+Solution: 
+ 
+
+      a xaa xa dxydxdyy 0 0 2 0 0 2222 2
+ 
+                           
+32
+3
+0
+22 adxxa a                                        
+                                                                         
+7. Evaluate 
+dydxyx
+a ya
+ 
+0 0 . 
+ Solution: 
+         a yaa xa dyxydxdyy 0 0 2 0 0 2 22
+ 
+                           
+62
+1 4
+0
+adyyay
+a
+                                      
+                                                                         
+ CHANGE THE ORDER OF INTEGRATION 
+ For changing the order of integration in a given double integral 
+Step 1:  Draw the region of integration by using the given limits. 
+Step 2:  After changing the order, consider 
+ dxdy  as horizontal strip  
+ dydx  as vertical strip 
+Step 3: Find the new limits. 
+Step 4: Evaluate the double integral. 
+ 
+   8. Change the order of integration in 
+
+aa
+22
+0y
+xdydx
+x + y  and hence evaluate it. 
+Solution: 
+ 
+a a
+y
+dydx
+yx
+x
+0
+22
+(Correct Form) 
+ Given limits
+: ; :0x y a y a  
+After changing the order,  
+dy dx vertical strip
+ 
+Now, limit  
+:0 ; :0x a y x  
+ 
+0 0 0 0
+1
+a x a x
+x 2 2 2 2 x dydx dy dxx + y x + y
+ 
+
+--- Page 4 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               4                                Department of Mathematics 
+ 
+1
+0 0
+1 tan
+xa
+yx xx   dx
+ 
+        
+1 1 1 1
+0
+tan 1 tan 0 tan 1 , tan 0 04
+a
+x        dx
+ 
+0 4
+a
+  dx
+ 
+ 04
+a
+x
+ 
+4
+a
+ 
+ 
+   9. Evaluate  
+
+  
+0 x
+y
+dxdyy e
+ 
+by changing the order of integration.  
+Solution:  
+Given limits: 
+x : 0   
+y : x   
+                                                                                            
+After changing the order, 
+horizontal stripdxdy
+ 
+ 
+  
+
+0
+0
+0 0
+)( dyxy edydxy e y yy y
+ 
+                          
+
+ 
+
+0
+dyyy e y  
+                          
+
+
+
+0
+dye y  
+01
+ye 
+ 
+ 
+0
+11
+ee 
+ 
+
+--- Page 5 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               5                                Department of Mathematics 
+ 
+0ee  
+ 
+001 0; 1e e e    
+ 
+ 
+10. Change the order of integration 
+2
+0
+y y
+xye dx dy
+ 
+
+0  and hence evaluate it. 
+Solution 
+ 
+ Given limits: 
+0,x x y
+ 
+0,yy 
+ 
+After changing the order,  
+dy dx vertical strip
+ 
+22
+0
+1 22
+y yy
+xx
+x
+ye dx dy ye dy dx
+  
+ 
+00
+ 
+                      
+dxdyey
+x
+x
+y
+ 
+  
+
+
+
+
+
+
+
+
+
+0
+2
+22 1  
+                     
+dxyde
+x
+x
+y
+ 
+  
+
+
+
+
+
+
+
+
+
+0
+2 )(2 1
+2  
+                              
+ 
+                    
+2
+0
+1
+2
+y
+x
+x x
+xe dx
+  
+   (Or) Use Substitution y2 = t, 2ydy = dt, Limits: t : x2  
+ 
+                   
+2
+0
+1 02
+x
+xxe dx
+     
+ 
+                   
+0
+1
+2
+xxe dx
+
+   
+                   
+  
+0
+1 (1)2 1 1 1 xxxe e   
+ 
+                  
+0
+1
+2
+xxxe e   
+ 
+                 
+ 
+01 (0 0) (0 1) 0, 12 ee     
+ 
+                 
+1
+2   
+   
+ 
+ 
+ 
+--- Page 6 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               6                                Department of Mathematics 
+ 
+ 
+11. Evaluate  
+22
+0
+ax
+xy dy dx
+
+
+a
+0  by changing the order of integration. 
+Solution: 
+               Given 
+220,y y a x    
+2 2 2y a x
+ 
+2 2 2x y a
+ 
+0,x x a
+ 
+After changing the order, 
+horizontal stripdxdy
+ 
+ 
+
+      a yaa ya dyxydydxyx 0 0 2 0 0 2222 2
+ 
+    
+ 
+22
+2
+y a y dy
+a
+0  
+        
+2
+31
+22
+a ydy y dy
+aa
+00
+ 
+        
+2 2 4
+00
+1
+2 2 2 4
+aa
+a y y         
+ 
+        
+44
+48
+aa
+ 
+          
+44
+48
+aa
+ 
+          
+4
+8
+a
+ 
+ 
+12. Changing the order of integration and hence evaluate
+2
+12 x
+x
+xy dy dx
+
+
+0 . 
+Solution: 
+               Given limits: 
+2yx
+ 
+22y x x y    
+ 
+0, 1xy
+ 
+After changing the order,  
+horizontal stripdxdy
+ 
+2
+21 2 1 2
+0 1 0
+12( ) (1)
+y yx
+x
+xy dy dx xy dxdy xy dxdy
+I I say
+
+
+  
+    
+00
+ 
+ 
+
+--- Page 7 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               7                                Department of Mathematics 
+ 
+To find 
+1I : 
+1
+1
+0
+y
+I xy dxdy
+0
+ 
+   
+1 2
+02
+y
+xy dy  0
+ 
+   
+1
+02 yy dy 0
+ 
+   
+1 2
+2
+y dy
+0
+ 
+  
+13
+06
+y
+ 
+  
+1 06 
+ 
+1
+1
+6I 
+ 
+To find 
+2I : 
+22
+2
+10
+y
+I xy dxdy
+
+
+ 
+    
+22 2
+1 02
+y
+xy dy
+
+ 
+ 
+    
+ 
+22
+1
+2
+2
+yy dy   
+ 
+    
+ 
+2
+2
+1
+442 y y y dy  
+ 
+    
+ 
+2
+23
+1
+1 442 y y y dy  
+ 
+    
+22 3 4
+1
+1 4 4
+2 2 3 4
+y y y  
+ 
+    
+   
+332 4 2 44 2 4 11 4(2) 2 4(1) 1
+2 2 3 4 2 3 4
+
+     
+ 
+    
+1 32 4 18 4 22 3 3 4      
+ 
+   
+1 28 1102 3 4   
+ 
+--- Page 8 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               8                                Department of Mathematics 
+ 
+   
+1 10(12) 28(4) 1(3)
+2 12
+ 
+ 
+   
+15
+2 12
+ 
+ 
+2
+5
+24I 
+ 
+15(1) 6 24I  
+ 
+9
+24
+ 
+3
+8I 
+ 
+13. Change the order of integration and hence evaluate
+ 
+1
+0
+2 y
+y
+dydxyx . 
+ 
+Solution: 
+Given limits: x = y, x = 2 – y  
+                      y = 0 , y = 1 
+ 
+After changing the order, dy dx  vertical strip 
+ 
+   
+
+
+1
+0
+2
+1
+2
+00
+1
+0
+2 xxy
+y
+dxdyyxdxdyyxdydxyx
+ 
+                           
+ 
+
+           1 0 2 1 2 0 2 0 2 22 dxyxdxyx xx  
+                            
+  3 1 24 5 8 1442 1 2
+1
+0
+2
+1
+2
+3
+  dxxxxdxx                            
+ 
+
+--- Page 9 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               9                                Department of Mathematics 
+ 
+14. Change the order of integration and hence evaluate
+ 
+
+
+3
+0
+4
+1
+)(
+y
+dydxyx . 
+ Solution: 
+               Given limits: x = 1, x = 
+y4   
+                                         y = 0 , y = 3 
+ 
+x                   – 2       – 1       0    1    2 
+y = 4 – x2        0         3        4     3   0 
+ 
+ 
+ 
+ 
+After changing the order, dy dx  vertical strip 
+  
+
+
+2
+1
+4
+0
+3
+0
+4
+1
+2
+)()(
+xy
+dxdyyxdydxyx
+ 
+                                
+
+
+       2 1 4 0 2 2 2 dxyyx x
+ 
+                               
+        2 1 2 4 3 4284 dxxxxx
+ 
+ 
+                               
+60
+241
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Page 10 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               10                                Department of Mathematics 
+ 
+ 
+15. Change the order of integration and hence evaluate
+2
+42
+4
+a ax
+x a
+dydx
+0 . 
+Solution: 
+               Given limits: 
+2
+2
+2
+4 (1)4
+2 4 (2)
+0 , 4
+xy x aya
+y ax y ax
+x x a
+   
+   
+
+ 
+Sub (1) in (2),                                                     
+22
+44 y aya 
+ 
+4
+2 416 y aya 
+ 
+4364y a y
+ 
+ 
+4364 0y a y
+ 
+ 
+3364 0y y a
+ 
+330 64 0y and y a  
+ 
+330 64y and y a
+ 
+04y and y a
+ 
+00when y x  
+ 
+216444 awhen y a x aa   
+ 
+After changing the order, dx dy  horizontal strip 
+dy dx vertical strip
+ 
+ 
+22
+24 2 4
+4 4
+aya ax a
+xya a
+dydx dxdy   
+00
+ 
+                
+ 
+2
+24
+4
+aya
+y
+a
+x dy
+0
+ 
+                
+4 2
+2 4
+a
+yay dya  0
+ 
+               
+4 2122 ( ) 4 a ya y dya  0
+ 
+
+--- Page 11 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               11                                Department of Mathematics 
+ 
+               
+432 3
+0
+()2 1232
+a
+y ya a  
+ 
+              
+3324 (4 )(4 )3 12 aaa a 
+ 
+            
+23 3232 (4 ) (4) 4 4 83 12 aa a    
+ 
+            
+23
+2 2 2
+32 64
+3 12
+32 16 16
+3 3 3
+aa
+a
+a a a
+
+  
+ 
+ 
+16. Change the order of integration and hence evaluate 
+ 
+a xa
+ax
+dxdyyx
+4
+0
+2
+4/2 . 
+Solution: 
+               Given limits: 
+2
+2
+2
+4 (1)4
+2 4 (2)
+0 , 4
+xy x aya
+y ax y ax
+x x a
+   
+   
+
+ 
+Sub (1) in (2),                                                     
+22
+44 y aya 
+ 
+4
+2 416 y aya 
+ 
+4364y a y
+ 
+ 
+4364 0y a y
+ 
+ 
+3364 0y y a
+ 
+330 64 0y and y a  
+ 
+330 64y and y a
+ 
+04y and y a
+ 
+00when y x  
+ 
+216444 awhen y a x aa   
+ 
+After changing the order,  
+dx dy  horizontal strip 
+
+--- Page 12 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               12                                Department of Mathematics 
+ 
+   
+a ya
+ay
+a xa
+ax
+dydxyxdxdyyx
+4
+0
+2
+4/
+4
+0
+2
+4/ 22
+ 
+                             
+       a ya ay dyxy 4 0 2 4/ 2 22  
+                             
+        a ady a yya 4 0 4 2 5 2 3 64 32 2  
+  
+Area as a double integral (Cartesian Coordinates) 
+
+R
+dydx or 
+
+R
+dxdy  
+17. Find the area of the circle x2 + y2 = a2. 
+ Solution: 
+Area of circle = 4  Area in first quadrant 
+                        
+ 
+
+
+a ya
+dydx
+0 0
+22
+4
+ 
+                       
+  
+a
+ya dyx
+0
+0
+22
+4
+ 
+                       
+ 
+a
+dyya
+0
+224  
+                      
+a
+a
+yayay
+0
+1
+2
+22 sin224              
+                     
+2
+2
+224 aa         
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+--- Page 13 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               13                                Department of Mathematics 
+ 
+ 
+18. Find the area bounded by the ellipse 
+22
+221xy ab   using double integration. 
+Solution: By the symmetry of the curve the area of the ellipse is
+
+
+
+
+
+
+
+
+2
+2
+2
+2
+xb 1-
+a a
+00
+xa b 1-
+a
+0
+0
+a 2
+2
+0
+a
+22
+0
+a2
+2 2 -1
+0
+2
+-1
+Area = 4 Area in the first quardrant
+= 4 dydx
+= 4 [y] dx
+x= 4b 1- dxa
+4b= a - x dxa
+4b x a x= a - x + sina 2 2 a
+4b a= sina2
+  
+
+
+π= 2ab 2
+=πab.
+  
+19. Find the double integration the area by the curves
+22y = 4ax and x = 4ay . 
+Solution: 
+                The area is closed by the parabola  
+ 
+
+
+
+22
+2
+22
+43
+43
+y = 4ax - - - - - - - -(1) and x = 4ay - - - - - - - -(2)
+To find the limits solve (1) and (2)
+x(2) y = 4a
+sub in (1)
+x = 4ax4a
+x = 64a
+( x - 64a ) = 0
+ 
+33
+33
+x = 0 or ( x - 64a )= 0
+x = 0 or x = 64a Þ x = 4a
+ 
+
+--- Page 14 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               14                                Department of Mathematics 
+ 
+   
+
+   
+
+2
+2
+4a 4ax 4a 4a 2
+4ax
+x
+0 0 0x 4a
+4a
+4a34a 321 22
+0
+0
+3 32
+5233 4332 2 2
+52 2
+2 2 2 2
+xArea = dydx = y dx = 4ax - dx4a
+1 x 1 x= 2 a x - x dx = 2 a -34a 4a 32
+4 a 1= (4a) - (4a)3 12a
+4 a 1 4 1= (4) (a) - 64a = a - 64a3 12a 3 12a
+(2 ) 16 32 16= a - a = a - a3 3 3 3
+16= 3 2a
+ 
+20. Find the area bounded by the parabolas 
+22y = 4- x and y = x  by double integration.  
+Solution:             
+ 
+The area is bounded by  
+ 
+(1)
+(2)
+
+
+2
+2
+y = 4 - x
+y = x
+ 
+2y = -(x - 4)
+is a parabola with vertex 
+(4,0)  
+and in the direction of negative x-axis both  
+the curves are symmetric about x-axis. 
+To find the limits solve (1)   and  (2) 
+2x
+4 - x = x
+2x = 4
+ 
+2y = 2 y = ± 2
+ 
+
+2
+2
+4-y2
+0 y
+Area = 2 dxdy
+ 
+ 
+2
+2
+4-y2
+0 y
+= 2 x dy
+ 
+
+2
+22
+0
+= 2 (4 - y - y ) dy
+ 
+
+2
+2
+0
+= 2 (4 - 2y ) dy
+ 
+
+--- Page 15 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               15                                Department of Mathematics 
+ 
+
+
+23
+0
+2y= 2 4y - 3
+ 
+  
+
+
+3
+22
+= 2 4 2 - - 03
+ 
+
+
+322(2)= 2 4 2 - 3
+ 
+
+
+122(2)(2)= 2 4 2 - 3
+ 
+
+
+
+42= 2 4 2 - 3
+ 
+   1= 2 4 2 1- 3
+ 
+
+
+2= 8 2 3
+ 
+16=23
+ 
+21. Evaluate 
+ 
+R
+22 dx)dyy(x  over the region R for which 
+, 0, 1.x y x y    
+Solution: 
+The region of integration is the triangle bounded by the lines  
+0, 0, 1x y x y   
+ 
+ Limits of y : 0  to  1 – x ;  Limits of x :  0  to 1 
+ 
+R
+22 dxdy)yx(
+  = 
+ 
+11
+22
+00
+x
+x y dydx
+
+  
+                                = 
+dx3 yyx
+1
+0
+x1
+0
+3
+2
+
+
+
+
+
+
+
+
+
+
+  
+                               
+1 3
+2
+0
+13 4 4
+0
+(1 )(1 ) 3
+(1 )
+3 4 12
+xx x dx
+x x x
+  
+  
+
+ 
+                               
+1 1 1
+3 4 12
+1
+6
+
+
+ 
+
+--- Page 16 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               16                                Department of Mathematics 
+ 
+ Area as a double integral (Polar Coordinates) 
+
+R
+rdrdθ  
+22. Find the area of the cardioid 
+r = a(1+ cosθ) by using double integration. 
+Solution: 
+               Given the curve in polar co ordinates 
+r = a(1+ cosθ)  
+ Area of the cardioid = 2(Area above the initial line)
+ 
+θ varies from 0 to π
+r varies from 0 to r = a(1 + cosθ)
+ 
+ 
+ 
+
+a(1+cosθ)π
+00
+Area = 2 rdrdθ
+ 
+
+
+a(1+cosθ)π 2
+0 0
+r= 2 dθ2
+ 
+
+π
+22
+0
+= a (1 + cosθ) dθ
+ 
+
+π
+22
+0
+= a (1 + 2cosθ+cos θ)dθ
+ 
+1 cos
+2
+  
+
+π
+2
+0
+= a 1 + 2cosθ+ dθ
+ 
+ 
+
+
+π
+2
+0
+31= a + 2cosθ+ cos2θ dθ22
+ 
+
+π
+2
+0
+3 1 sin2θ=a θ+2sinθ+ sinnπ=0, n2 2 2
+ 
+
+
+2 3=a π2
+ 
+23πa= 2
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Page 17 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               17                                Department of Mathematics 
+ 
+23. Find the area inside the circle 
+r = asinθ  but lying outside the cardioid
+ r = a 1-cosθ . 
+Solution: 
+               Given 
+(1)r = asinθ  
+                    and
+  (2)r = a 1-cosθ  
+Eliminating r from (1) and  (2) 
+asinθ=a(1-cosθ)
+sinθ+cosθ=1------(3)
+ 
+2 2 2(3) sin θ+cos θ+2sinθcosθ=1
+1+ 2sin2θ=1
+sin2θ=0
+2θ=0, π
+πθ=0, 2
+ 
+
+π asinθ2
+0 a(1-cosθ)
+Area = r drdθ
+ 
+ 
+
+
+asinθπ 22
+0 a(1-cosθ)
+rArea = 2
+ 
+
+π 2
+2 2 2 2
+0
+1= a sin θ-a (1-cosθ) dθ2
+ 
+ 
+π2 2
+22
+0
+a= sin θ- 1-2cosθ+cos θ dθ2
+ 
+
+π2 2
+22
+0
+a= sin θ-1 2cosθ cos θ dθ2
+ 
+ 
+22
+00
+sindd
+
+  
+π2 2
+22
+0
+a= -1 2cosθ dθ cos θ θ2
+ 
+ 
+2 π 2
+0
+a=-θ+2sinθ2
+ 
+
+
+2a ππ= - + 2sin - 02 2 2
+ 
+
+
+2a π= - + 222
+ 
+2a= 4 -π4
+ 
+ 
+ 
+ 
+ 
+
+--- Page 18 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               18                                Department of Mathematics 
+ 
+ 
+24. 
+Find the area bounded between
+r = 2cosθ andr=4cosθ . 
+Solution: 
+
+R
+Area = rdrdθ
+ 
+ Where the region R is the area between 
+ the circles 
+r = 2cosθ andr=4cosθ  
+ r variesfrom r = 2cosθ to r=4cosθ
+ππθvariesfrom - to22
+ 
+
+π 4cosθ2
+-π 2cosθ2
+Area = r dr dθ
+ 
+
+
+π 4cosθ22
+-π 2cosθ2
+r=dθ2
+ 
+
+π 2
+22
+-π 2
+1= 16cos θ-4cos θ dθ2
+ 
+
+π 2
+2
+-π 2
+1= 12cos θdθ2
+ 
+
+π 2
+2
+-π 2
+= 6 cos θdθ
+ 
+
+π 2
+2
+0
+= 6(2) cos θdθ
+ 
+
+π 2
+2
+0
+1 π 1 π= 6(2) cos θdθ=2 2 2 2
+ 
+=3π
+ 
+ Conversion from Cartesian to Polar in double integrals 
+ Evaluation of double integrals by changing Cartesian coordinates to polar coordinates: 
+Changing from 
+( , ) ( , )x y to r  , the variables are related by 
+cos , sinx r y r  
+and dx dy J dr d r dr d
+ 
+   ddrrrrfdydxyxf )sin,cos(),(
+ 
+  
+ 
+ 
+ 
+ 
+ 
+
+--- Page 19 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               19                                Department of Mathematics 
+ 
+Formula 
+
+
+
+
+
+
+
+
+ 
+ 
+ 
+evenisnifnnn nnn
+oddisnifnnn nnn
+dd nn
+22)4()2(
+1)5()3()1(
+13)4()2( 2)5()3()1(
+cossin
+2/
+0
+2/
+0 
+
+
+
+
+
+
+ 
+ 
+25. Evaluate 
+22()
+00
+xye dx dy
+
+
+ by changing to polar coordinates. And hence find 
+2
+0
+
+
+
+xe dx  
+Solution: 
+cos , sinx r y r
+ 
+r varies from 0 to ,  varies from 0 to  
+ 
+ 
+and r: 0 to t: 0 to  
+ 
+ 
+ 
+Since  
+ 
+ 
+and dx dy r dr d
+
+
+2
+
+22()
+00
+xyI e dx dy
+
+
+2
+2
+00
+
+ 
+
+re r dr d
+
+
+2
+2
+00
+1 22
+
+   
+
+te dt d let r t r dr dt
+
+
+
+
+2
+0
+0
+1
+2
+ted
+
+
+
+2
+00
+0
+1 0, 12 e e d e e
+
+     
+ 
+2
+2
+0
+0
+1 1 1 02 2 2 2 4d
+
+      
+2 2 2 2()
+0 0 0 0 4
+   
+      x y x ye dx dy e dx e dy 
+22
+00 4
+
+ xxe dx e dx 
+22
+2
+0042
+
+   
+
+xxe dx e dx
+
+--- Page 20 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               20                                Department of Mathematics 
+ 
+ 
+26. Evaluate  by changing to polar coordinates. 
+Solution: 
+ 
+The limits of x are x=0 to x=2,  
+The limits of y are y=0 to y=  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+27. Evaluate  by changing to polar coordinates. 
+Solution: 
+ 
+The limits of x are x=y to x=a, The limits of y are y=0 to y=a 
+,   
+ 
+222
+22
+00
+xx
+x dy dx
+xy
+
+
+cos , sinx r y r
+and dx dy r dr d
+22xx
+0 cos 0
+0 cos 0 2
+yr
+r and
+
+
+  
+    
+2 2 2
+22
+2
+2 2 0 sin 0
+2 0 sin 0
+0
+2 cos 0
+2cos
+y x x y x x x r
+x y x
+rr
+r
+
+
+
+
+
+       
+   
+
+  
+
+var 0 2cos , var 0 2r ies from to ies from to 
+222
+22
+00
+xx
+xI dy dx
+xy
+
+
+
+2cos2
+2
+00
+cosr r dr dr
+ 
+ 
+2cos2
+00
+cosr dr d
+ 
+
+2cos22
+0 0
+cos 2 r d
+ 
+ 
+22
+33
+00
+1 2 44cos 2 cos 2 .12 3 3dd
+
+       
+2
+22
+0
+aa
+y
+x dx dy
+xy
+cos , sinx r y r
+and dx dy r dr d
+cos sin 4x y r r       
+cos cos ax a r a r     
+
+--- Page 21 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               21                                Department of Mathematics 
+ 
+ 
+r varies from 0 to , varies from 0 to  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+28. Evaluate  by changing to polar coordinates 
+Solution: 
+ 
+The limits of x are x=0 to x=2a, The limits of y are y=0 to y =  
+ 
+ 
+ 
+ 
+0 sin 0
+0 sin 0 0
+yr
+r and
+
+
+  
+    
+cos
+a
+
+
+4
+
+2
+22
+0
+aa
+y
+xI dx dy
+xy
+
+
+cos 224
+00
+cos
+a
+r r dr dr
+ 
+ 
+cos4
+22
+00
+cos
+a
+r dr d
+ 
+
+34 cos
+2
+0 0
+cos 3
+a
+r d
+ 
+ 
+34
+2
+3
+0
+1 cos 03 cos a d
+
+ 
+3 4
+0
+sec3 a d
+
+ 
+ 
+3
+4
+0log(sec tan )3 a  
+   
+33
+log sec tan log sec0 tan 0 log 2 13 4 4 3        aa
+ 
+222
+22
+00
+
+
+a x x
+x y dy dx
+cos , sinx r y r
+and dx dy r dr d
+22 ax x
+0 sin 0
+0 sin 0 0
+  
+    
+yr
+r and
+
+
+2 2 2
+22
+2
+2 2 0 cos 0
+2 0 cos 0 2
+2 cos 0
+2 cos
+       
+     
+  
+
+y ax x y ax x x r
+x y ax
+r ar
+ra
+
+
+
+
+var 0 2 cos , var 0 2r ies from to a ies from to 
+
+--- Page 22 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               22                                Department of Mathematics 
+ 
+ 
+ 
+ 
+ 
+   
+   
+ 
+ 
+29. 
+ 
+Evaluate  by changing to polar coordinates. 
+Solution: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+222
+22
+00
+
+
+a ax x
+I x y dy dx
+ 
+2 cos2
+2
+00
+
+a
+r r dr d
+
+
+
+ 
+2 cos2
+3
+00
+
+a
+r dr d
+
+
+
+2 cos42
+0 04
+ 
+a
+r d
+
+
+
+ 
+42
+0
+2 cos 04    a d
+
+ 
+ 
+442
+44
+0
+16 3 1 3cos 4 . . .4 4 2 2 4   aada
+
+
+ 
+22
+22
+00
+
+
+aya
+x y dy dx
+cos , sinx r y r
+and dx dy r dr d
+22The limits of are x=0 , , and limits of y are y=0, y=ax x a y
+2 2 2 2 2
+22
+0 cos 0 0
+0and cos 0 sin 02
+sin 0 0
+x r x a y x y a y
+r r a r
+ra
+
+  
+
+        
+     
+    
+πr varies from 0 to , θ varies from 0 to 2a
+ 
+22
+22
+00
+
+
+aya
+I x y dy dx
+ 
+2
+2
+00
+
+a
+r r dr d
+
+
+ 
+2
+3
+00
+
+a
+r dr d
+
+
+
+--- Page 23 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               23                                Department of Mathematics 
+ 
+ 
+ 
+ Triple Integration (Cartesian Coordinates) 
+ 
+Also  
+ 
+ 
+30. Evaluate  
+ 
+Solution: 
+ 
+ 
+ 
+31. Evaluate  
+ 
+Solution: 
+I =     =  
+=  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+42
+0 04
+ 
+a
+r d
+
+
+ 
+4 4 4 42
+2
+0
+0 4 4 4 2 8
+    a a a ad
+
+ 
+2 2 2
+1 1 1
+z y x
+z z y y x x
+I f (x, y, z) dx dy dz
+  
+   
+2 2 2
+1 1 1
+x y z
+x x y y z z
+I f (x, y, z) dz dy dx
+  
+   
+1 2 3
+000
+xyz dz dy dx
+1 2 3
+x=0 y=0 z=0
+I xyz dz dy dx   
+312 2
+00 0
+z dy dx2  
+312
+000
+9 0 dydx2 
+21 2
+0 0
+9yx dx22  
+1
+0
+94x 0 dx22 
+111 2
+00 0
+9 x 1 92x dx 9 x dx 9 9 02 2 2 2        
+111
+x+y+z
+000
+e dxdydz
+1 1 1
+x y z
+z=0 y=0 x=0
+e dx dy dz   
+11
+1 y z y z
+00
+e e dy dz  
+ 
+1
+z 2 z 1 z
+0
+e 2e e dz
+ 
+32
+3
+3 3 1
+1
+e e e
+e
+   
+
+--- Page 24 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               24                                Department of Mathematics 
+ 
+32. Evaluate 
+dzdydxzyx
+abc
+)(
+000
+ . 
+ Solution: 
+dzdyzxyxxdzdydxzyx
+abcabc
+0
+2
+00000 2)(        
+ 
+                                                 
+dzdyzayaa
+bc
+        2 2 00  
+                                                 
+dzyzayaya
+bc
+0
+22
+0 22         
+                                                 
+dzbzababa
+c
+       22 22 0  
+                                                 
+c
+zbazbazba
+0
+222
+222         
+                                                 
+2
+)( cbacba   
+33. 
+ 
+Evaluate  . 
+Solution: 
+I =  
+  =  
+ =  
+ =  =   =  
+34. Evaluate 
+dxdydze zyx
+yxx
+
+
+
+00
+2log
+0 .  
+ Solution: 
+  dxdyeeedxdydze xyyxz x zyx yxx     0
+0
+2log
+000
+2log
+0
+ 
+  
+4
+0
+x
+0
+yx
+0
+dzdydxz
+xy4x
+x=0 y=0 z=0
+z dz dydx
+
+  
+dydxzx yx  
+
+
+
+
+
+
+
+ 4
+00 0
+2
+2
+ dydxyx
+x
+ 
+4
+002
+1
+dxyxy
+x
+0
+4
+0
+2
+22
+1          
+24
+2
+0
+1xx dx22  
+1634 3 4 3
+4
+0
+34
+0
+2          xdxx
+--- Page 25 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               25                                Department of Mathematics 
+ 
+                                             
+  dxdyeeee yxyx
+x
+  22
+0
+2log
+0  
+                                           
+        2log 0 0 2 2 2 dxeeee x yx y x  
+                                           
+8
+5
+2
+3
+2
+2log
+0
+2
+4
+        dxeee xx x  
+35. Evaluate 
+ 
+Solution: 
+Let   
+            
+ 
+ 
+ 
+ 
+ 
+ 
+36. Evaluate  for all positive values of x,y,z for which the integral is real. 
+Solution: 
+Let    
+ 
+ 
+ 
+2 2 222
+2 2 2 2
+0 0 0
+a x ya a x
+dz dy dx
+a x y z
+
+    
+2 2 222
+2 2 2 2
+0 0 0
+
+  
+
+    
+a x ya a x
+x y z
+dz dy dxI
+a x y z
+2 2 2
+22
+1
+2 2 2
+00 0
+sin
+a x y
+a a x
+z dy dx
+a x y
+
+
+
+
+  
+   
+22
+11
+00
+sin 1 sin 0
+a a x
+dy dx
+
+
+22
+00
+02
+a a x
+dy dx
+
+
+ 
+22
+0
+02
+a
+ax
+y dx   
+22
+02
+a
+a x dx
+2
+2 2 1
+0
+sin2 2 2
+a
+x a xax a     
+ 
+2 2 2
+0 0 02 2 2 8      aa  
+2 2 2
+1
+dz dy dx
+x y z   
+222 111
+2 2 2
+0 0 0 1
+
+  
+
+    
+xyx
+x y z
+dz dy dxI
+x y z
+22
+2 1 11
+1
+22
+00 0
+sin
+1
+xy
+x
+z dy dx
+xy
+
+
+
+
+  
+   
+211
+11
+00
+sin 1 sin 0
+x
+dy dx
+
+
+--- Page 26 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               26                                Department of Mathematics 
+ 
+ 
+ 
+37. Evaluate  over the region of integration bounded by the planes , 
+ 
+Solution: 
+Here z varies from  to  
+        y varies from  to  
+         x varies from  to  
+ 
+                                 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+211
+00
+02
+x
+dy dx
+
+
+ 
+21 1
+0
+02
+x
+y dx   
+1 2
+2
+0
+128x dx  
+ 
+3
+1V
+dz dy dx
+x y z  
+0, 0xy
+0, 1z x y z   
+0z 
+1z x y  
+0y
+1yx
+0x
+1x
+
+   
+111
+33
+0 0 0
+1
+11
+
+  
+
+        
+xyx
+V x y z
+dz dy dx dz dy dx
+x y z x y z
+ 
+111
+3
+0 0 0
+1
+xyx
+x y z dz dy dx
+
+
+     
+ 
+1211
+00 0
+1
+2
+xyx
+x y z dy dx
+     
+ 
+11
+22
+00
+1 212
+x
+x y dy dx
+
+    
+ 
+11
+2
+00
+11 124
+x
+x y dy dx
+
+    
+ 
+111
+0 0
+111
+2 4 1
+x
+xyy dx
+  
+ 
+11
+1
+00
+11 124
+x
+y x y dx
+
+   
+    
+1
+11
+0
+111 2 0 124x x dx       
+1
+0
+1 1 1 1
+2 4 4 2 1
+x dxx     
+1
+0
+1 3 1
+2 4 4 1
+x dxx    
+--- Page 27 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               27                                Department of Mathematics 
+ 
+ 
+ 
+                                    
+Volume using Triple Integral 
+38. Find the volume of the ellipsoid  
+Solution: 
+Since the ellipsoid is symmetric about the coordinate planes. 
+Volume of ellipsoid = volume in the first octant. 
+ 
+ 
+In the first octant, 
+z varies from 0 to  
+y varies from 0 to  
+x varies from 0 to a 
+volume  
+              
+            
+          
+ 
+12
+0
+13 log 12 4 8 xxx    
+ 1 3 1 log 2 0 0 02 4 8       
+15log 22 16
+2 2 2
+2 2 2 1x y z a b c  
+2 2 2
+2 2 2 1x y z a b c  
+8 
+22
+221 xyc ab
+2
+21 xb a
+2 2 2
+2 2 211
+0 0 0
+8
+  
+  
+   
+x x ybc
+a a a b
+x y z
+dz dy dx
+ 
+2
+222
+22
+1
+1
+0
+00
+8
+xb xya a c
+abz dy dx
+
+
+ 
+2
+21 22
+22
+00
+81
+xb
+a a
+xyc dy dxab
+
+  
+2
+21 2
+22
+2
+00
+81
+xb
+a a
+cxb y dy dxba
+
+   
+--- Page 28 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               28                                Department of Mathematics 
+ 
+         
+          
+         
+        
+        
+ 
+39. 
+ 
+Find the volume of the tetrahedron bounded by the plane and the coordinate’s planes. 
+Solution: 
+The region of integration is the region bounded by  
+z varies from 0 to  
+y varies from 0 to  
+x varies from 0 to a 
+volume  
+             
+            
+           
+2
+212
+2
+22
+2 2 1
+2 2
+0
+2
+0
+1
+8 1 sin22
+1
+xb
+a
+a
+xb ac y x yb y dy dxba xb a
+
+
+     
+
+
+ 
+2
+2 1 1
+2
+0
+4 1 sin 1 sin 0
+a
+cxb dxba   
+2
+2
+2
+0
+4 1 2
+a
+cxb dxba 
+2
+2
+0
+21
+a
+xbc dxa 
+3
+2
+0
+3
+2
+12 3
+242 0 2 23 3 3 3
+a
+xbc x a
+a a abc a bc a bc abca
+
+   
+
+                 
+1x y z a b c  
+1, 0, 0, 0x y z x y za b c     
+1 xyc ab 
+1 xb a 
+11
+0 0 0
+           
+  
+   
+x x ybca a ba
+x y z
+dz dy dx
+ 
+1
+1
+000
+xb xyaa c ab dy dxz   
+1
+00
+1
+xb aa
+xyc dy dxab
+
+  
+12
+0 0
+1 2
+xba axyc y dxab     
+--- Page 29 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               29                                Department of Mathematics 
+ 
+          
+           
+          
+        
+     
+40. 
+ 
+Find the volume of sphere  using triple integrals. 
+Solution: 
+Since the sphere is symmetric about the coordinate plane  
+Volume of sphere = volume in the first octant. 
+Int the first octant, 
+z varies from 0 to  
+y varies from 0 to  
+x varies from 0 to a 
+Volume of sphere = 
+ 
+                                 
+                                
+                               
+                               
+                                
+2
+2
+0
+11 1 12
+a
+x x xc b b dxa a b a                     
+22
+0
+112
+a
+x b xc b dxaa              
+2
+0
+12
+a
+bxc dxa  
+2
+0
+12
+a
+bc x dxa  
+ 
+3
+0
+1
+0132 6 6
+a
+x
+bc abc abca
+a
+    
+
+
+2 2 2 2x y z a  
+2 2 2 2x y z a  
+8 
+2 2 2a x y
+22ax
+2 2 222
+0 0 0
+8
+
+  
+   
+a x ya a x
+y x z
+dz dy dx
+ 
+22
+2 2 2
+0
+00
+8
+
+
+ 
+a a x
+a x y
+z dy dx
+22
+2 2 2
+00
+8
+a a x
+a x y dy dx
+
+  
+22
+2 2 2 22
+1
+22
+0 0
+8 sin22
+ax
+a
+y a x y a x y dx
+ax
+
+
+    
+2 2 2 2
+11
+0
+8 0 sin (1) 0 sin (0)22
+a
+a x a x dx            
+22
+11
+0
+8 sin (1) sin (0)2
+a
+ax dx 
+--- Page 30 ---
+18MAB102T Advanced Calculus and Complex Analysis                                        Multiple Integrals 
+ 
+ 
+SRM IST, Ramapuram.                                               30                                Department of Mathematics 
+ 
+ 
+ 
+*  * *  * * 
+                                
+                                
+ 
+22
+0
+402
+a
+a x dx  
+3 3 3 3
+23
+0
+242 2 23 3 3 3
+a
+x a a aa x a                     
